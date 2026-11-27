@@ -14,17 +14,7 @@
  **2.利用QUIC Client Initial 分片**: 
      Chrome/Firefox以及代理客户端等多已支持，为支持quic协议的网站返回alpn=h3，为指定站点返回alpn:h3,仅ipv6hints的HTTPS记录并屏蔽A记录等 
 
-> **支持情况**：
-> > 
->  CF站点（含X.com),
-> > 
-> Meta系,
-> 
-> Google系(含YouTube，Gemini 只需代理robinfrontend-pa.googleapis.com,signaler-pa.googleapis.com,其他全部IPV6直连),
-> 
-> reddit,twitch,discord,onlyfans
->  等支持h3的其他网站。
-> 
+
 **连通性测试**
 
 <p align="center">
