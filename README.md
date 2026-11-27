@@ -9,12 +9,12 @@
 </div>
  
  **1.基于ECH拓展**： 
-     智能为 Cloudflare / Meta 站点HTTPS RR 注入 ECH 配置 实现直连访问受阻网站
+     智能为 Cloudflare / Meta 站点HTTPS RR 注入 ECH 配置 
      
  **2.利用QUIC Client Initial 分片**: 
-     Chrome/Firefox以及代理客户端等多已支持，为支持quic协议的网站返回alpn=h3，为指定站点返回alpn:h3,仅ipv6hints的HTTPS记录并屏蔽A记录等 实现直连访问受阻网站
+     Chrome/Firefox以及代理客户端等多已支持，为支持quic协议的网站返回alpn=h3，为指定站点返回alpn:h3,仅ipv6hints的HTTPS记录并屏蔽A记录等 
 
-> **支持情况**：日常使用 **80%** 以上的未主动屏蔽CNIP的网站都可直连。
+> **支持情况**：
 > > 
 >  CF站点（含X.com),
 > > 
